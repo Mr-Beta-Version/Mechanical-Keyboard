@@ -18,7 +18,7 @@ Play satisfying **mechanical keyboard sounds** on every keystroke, in any app, s
 Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/<your-username>/mech-keyboard.git
+git clone https://github.com/Mr-Beta-Version/mech-keyboard.git
 cd mech-keyboard
 pip install -r requirements.txt
 python mech_keyboard_app.py
